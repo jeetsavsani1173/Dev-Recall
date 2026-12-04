@@ -6,6 +6,7 @@ window.DR_CATALOG = {
     name: 'PrepStack',
     tagline: 'Revise any tech topic in minutes before your interview',
     repo: 'https://github.com/jeetsavsani1173/PrepStack',
+    url: 'https://jeetsavsani1173.github.io/PrepStack/',
     author: 'Jeet Savsani'
   },
   modules: [

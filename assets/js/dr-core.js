@@ -224,6 +224,13 @@
     const nCode = secs.reduce((a, s) => a + codeList(s).length, 0);
     const words = JSON.stringify(d).split(/\s+/).length;
     const mins = Math.max(5, Math.round(words / 230 / 5) * 5);
+    const pageUrl = sec => (CAT.site.url || '') + m.id + '/' + d.id + '.html' + (sec ? '#' + sec.id : '');
+    function editUrl(sec) {
+      const where = d.title + (sec ? ' › ' + sec.t : '');
+      const q = new URLSearchParams({ template: 'content-fix.yml', title: '[Content] ' + where, page: pageUrl(sec), section: sec ? sec.t : '(whole topic)' });
+      return CAT.site.repo + '/issues/new?' + q.toString();
+    }
+    const aiBase = { topic: d.title, module: m.name };
 
     app.innerHTML = header({ menu: true, crumbs: [{ label: m.name, href: modUrl(m), cls: 'm-hide' }, { label: d.title }] }) + `
       <div class="wrap"><aside class="side" id="side" aria-label="Sections"></aside><main class="topic" id="main"></main></div>
@@ -242,11 +249,11 @@
         ${s.table ? `<div class="blk-h">📊 ${esc(s.table.title || 'Compare')}</div><div class="tbl-w"><table class="tbl"><thead><tr>${s.table.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
         ${codeList(s).length ? `<div class="blk-h">💻 Code</div>${codeList(s).map(codeBlock).join('')}` : ''}
         ${s.tips && s.tips.length ? `<div class="blk-h">⚠️ Watch out</div><div class="tips"><ul>${s.tips.map(t => `<li>${rich(t)}</li>`).join('')}</ul></div>` : ''}` : '';
-      const qa = s.qa && s.qa.length ? `<div class="blk-h">🎯 Interview questions</div><div class="qa">${s.qa.map(q => `<details><summary>${rich(q[0])}</summary><div class="ans">${String(q[1]).split('\n').map(p => `<p>${rich(p)}</p>`).join('')}</div></details>`).join('')}</div>` : '';
+      const qa = s.qa && s.qa.length ? `<div class="blk-h">🎯 Interview questions</div><div class="qa">${s.qa.map((q, qi) => `<details><summary>${rich(q[0])}</summary><div class="ans">${String(q[1]).split('\n').map(p => `<p>${rich(p)}</p>`).join('')}${DR.ai ? `<button class="ai-q" data-act="ai-q" data-qi="${qi}">✨ Ask AI to go deeper</button>` : ''}</div></details>`).join('')}</div>` : '';
       return `<article class="card${isDone ? ' done' : ''}${isClosed ? ' closed' : ''}" id="${esc(s.id)}" data-id="${esc(s.id)}" data-level="${s.level}">
         <div class="card-h" data-act="toggle" role="button" tabindex="0" aria-expanded="${!isClosed}"><span class="num">${isDone ? '✓' : s.n}</span><div class="ttl"><h3>${esc(s.t)}</h3><div class="tl">${rich(s.tldr)}</div></div><span class="pill ${s.level}">${LEVELS[s.level]}</span><span class="chev" aria-hidden="true">▾</span></div>
         <div class="card-b">${learn}${qa}
-          <div class="card-f"><button class="done-btn" data-act="done">${isDone ? '✓ Revised' : 'Mark as revised'}</button>${s.hood ? '<button class="hood-btn" data-act="hood">🔬 Under the hood</button>' : ''}<a class="to-top" href="#top">↑ top</a></div>
+          <div class="card-f"><button class="done-btn" data-act="done">${isDone ? '✓ Revised' : 'Mark as revised'}</button>${s.hood ? '<button class="hood-btn" data-act="hood">🔬 Under the hood</button>' : ''}${DR.ai ? '<button class="hood-btn" data-act="ai">✨ Ask AI</button>' : ''}<span class="f-end"><a class="edit-link" href="${esc(editUrl(s))}" target="_blank" rel="noopener" title="Report a mistake or suggest an improvement on GitHub">✏️ Suggest an edit</a><a class="to-top" href="#top">↑ top</a></span></div>
         </div></article>`;
     }
     function renderSide() {
@@ -269,7 +276,9 @@
             <div class="tb-grp"><span class="tb-label">Mode</span>${seg('mode', mode, [['read', '📖 Read'], ['quiz', '🎯 Quiz']])}</div>
             <div class="tb-grp"><span class="tb-label">Level</span>${seg('level', level, [['all', 'All'], ['basic', 'Basics'], ['mid', 'Intermediate'], ['adv', 'Advanced']])}</div>
             <div class="tb-grp"><button class="chip-btn" data-act="expand">Expand all</button><button class="chip-btn" data-act="collapse">Collapse all</button></div>
+            <div class="tb-grp tb-tools">${DR.ai ? '<button class="chip-btn" data-act="ai-topic">✨ Ask AI</button>' : ''}<button class="chip-btn" data-act="print" title="Print or save the full sheet as PDF">🖨️ Print / PDF</button><a class="chip-btn" href="${esc(editUrl())}" target="_blank" rel="noopener">✏️ Suggest an edit</a></div>
           </div>
+          <div class="print-only print-src">${esc(CAT.site.name)} · ${esc(pageUrl())}</div>
           ${mode === 'quiz' ? '<div class="quiz-note">🎯 <b>Quiz mode:</b> only the interview questions are shown. Answer out loud first, then click a question to check your answer.</div>' : ''}
         </section>
         ${mode === 'read' && d.quick ? `<section class="quick" id="quick"><h2>⚡ 15-minute revision <small>The must-know points. Read these first.</small></h2><ol>${d.quick.map(q => `<li>${rich(q)}</li>`).join('')}</ol></section>` : ''}
@@ -346,6 +355,10 @@
       else if (act === 'done') { const dn = myDone(); if (dn[c.dataset.id]) delete dn[c.dataset.id]; else dn[c.dataset.id] = 1; store.set('done', done); syncCard(c); toast(dn[c.dataset.id] ? 'Marked as revised ✓' : 'Unmarked'); }
       else if (act === 'hood') openHood(c.dataset.id);
       else if (act === 'close-hood') closeHood();
+      else if (act === 'ai' && DR.ai) { const s = secs.find(x => x.id === c.dataset.id); DR.ai.open({ ...aiBase, kind: 'section', section: s.t, tldr: s.tldr, points: s.points }); }
+      else if (act === 'ai-q' && DR.ai) { const s = secs.find(x => x.id === c.dataset.id), q = s.qa[+el.dataset.qi]; DR.ai.open({ ...aiBase, kind: 'question', question: q[0], answer: q[1] }); }
+      else if (act === 'ai-topic' && DR.ai) DR.ai.open({ ...aiBase, kind: 'topic', quick: d.quick });
+      else if (act === 'print') window.print();
       else if (act === 'copy-code') toast(await copy(codes[+el.dataset.ci]) ? 'Code copied' : 'Copy failed');
       else if (act === 'reset') { if (confirm('Reset your revised marks for ' + d.title + '?')) { done[d.id] = {}; store.set('done', done); rerender(); } }
       else if (act === 'expand' || act === 'collapse') { $$('.card[data-id]').forEach(k => { const cl = act === 'collapse'; k.classList.toggle('closed', cl); $('.card-h', k).setAttribute('aria-expanded', String(!cl)); if (cl) closed[ckey(k.dataset.id)] = 1; else delete closed[ckey(k.dataset.id)]; }); store.set('closed', closed); }
@@ -358,6 +371,35 @@
     $('#menu').onclick = () => body.classList.add('nav-open');
     $('#scrim').onclick = () => body.classList.remove('nav-open');
     $('#totop').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    /* Printing (button or Ctrl/⌘P) always produces the full sheet: read mode, all levels, every card,
+       answer and "under the hood" panel open, light theme. Everything is restored afterwards. */
+    let printSaved = null;
+    function preparePrint() {
+      if (printSaved) return;
+      printSaved = { mode, theme: document.documentElement.getAttribute('data-theme'), y: window.scrollY };
+      document.documentElement.setAttribute('data-theme', 'light');
+      if (mode !== 'read') { mode = 'read'; renderSide(); renderMain(); }
+      $$('.card[data-id]').forEach(c => {
+        c.hidden = false; c.classList.remove('closed');
+        const s = secs.find(x => x.id === c.dataset.id), h = s.hood;
+        if (h) $('.card-f', c).insertAdjacentHTML('beforebegin', `<div class="hood-print"><div class="blk-h">🔬 Under the hood${h.impl ? ' · ' + rich(h.impl) : ''}</div>${h.diagram ? `<pre class="diagram">${esc(h.diagram)}</pre>` : ''}${h.points ? `<ul class="pts">${h.points.map(p => `<li>${rich(p)}</li>`).join('')}</ul>` : ''}</div>`);
+      });
+      $$('[data-grp]').forEach(h => { h.hidden = false; });
+      $$('.qa details').forEach(x => { if (!x.open) { x.open = true; x.dataset.printOpened = '1'; } });
+    }
+    function restorePrint() {
+      if (!printSaved) return;
+      const p = printSaved; printSaved = null;
+      document.documentElement.setAttribute('data-theme', p.theme || 'light');
+      $$('.hood-print').forEach(x => x.remove());
+      $$('.qa details[data-print-opened]').forEach(x => { x.open = false; delete x.dataset.printOpened; });
+      if (p.mode !== mode) { mode = p.mode; renderSide(); renderMain(); }
+      $$('.card[data-id]').forEach(c => c.classList.toggle('closed', !!closed[ckey(c.dataset.id)]));
+      applyLevel(); window.scrollTo(0, p.y);
+    }
+    window.addEventListener('beforeprint', preparePrint);
+    window.addEventListener('afterprint', restorePrint);
 
     let spyT;
     function spy() {

@@ -3,6 +3,7 @@
 // 2. Data files register correctly; section ids are unique; required fields exist.
 // 3. Every code snippet with `out` is executed and must print exactly `out`.
 // 4. Relative href/src links in all HTML shells resolve to files.
+// 5. SEO: canonical + og:image on every page, share images exist, sitemap lists exactly the pages.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -100,6 +101,29 @@ for (const f of htmlFiles) {
     if (/^(https?:|data:|mailto:|\/)/.test(url)) continue;
     if (!fs.existsSync(path.resolve(path.dirname(f), url))) fail(`${path.relative(ROOT, f)}: broken link "${url}"`);
   }
+}
+
+// SEO tags, share images and sitemap
+const BASE = CAT.site.url, pages = new Set();
+for (const f of htmlFiles) {
+  const rel = path.relative(ROOT, f).split(path.sep).join('/');
+  if (rel === '404.html') continue;
+  const src = fs.readFileSync(f, 'utf8');
+  const want = BASE + rel.replace(/(^|\/)index\.html$/, '$1');
+  pages.add(want);
+  const canon = (src.match(/<link rel="canonical" href="([^"]+)">/) || [])[1];
+  if (canon !== want) fail(`${rel}: canonical should be ${want} (got ${canon})`);
+  const img = (src.match(/<meta property="og:image" content="([^"]+)">/) || [])[1];
+  if (!img || !img.startsWith(BASE)) fail(`${rel}: missing og:image`);
+  else if (!fs.existsSync(path.join(ROOT, img.slice(BASE.length)))) fail(`${rel}: og:image ${img.slice(BASE.length)} not found (run node tools/og.mjs)`);
+  for (const [, j] of src.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(j); } catch (e) { fail(`${rel}: invalid JSON-LD`); } }
+}
+const smPath = path.join(ROOT, 'sitemap.xml');
+if (!fs.existsSync(smPath)) fail('sitemap.xml missing (run node tools/shells.mjs)');
+else {
+  const locs = new Set([...fs.readFileSync(smPath, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1]));
+  for (const u of pages) if (!locs.has(u)) fail(`sitemap.xml: missing ${u}`);
+  for (const u of locs) if (!pages.has(u)) fail(`sitemap.xml: ${u} has no page`);
 }
 
 console.log(`Checked ${htmlFiles.length} HTML files · ran ${ran} snippets (${skipped} without output, e.g. browser-only)`);
