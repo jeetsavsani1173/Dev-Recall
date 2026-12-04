@@ -1,4 +1,4 @@
-/* Dev Recall — Frontend Testing & Tooling interview cheat sheet.
+/* PrepStack — Frontend Testing & Tooling interview cheat sheet.
    Sources consulted: jestjs.io, vitest.dev (incl. Vitest 4 release notes), testing-library.com
    (queries, user-event, guiding principles), playwright.dev (auto-waiting, locators, fixtures,
    visual comparisons), docs.cypress.io, mswjs.io, vite.dev (Why Vite, dep pre-bundling, Vite 8

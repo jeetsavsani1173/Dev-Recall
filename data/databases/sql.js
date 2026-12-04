@@ -1,4 +1,4 @@
-/* Dev Recall — SQL Queries interview cheat sheet.
+/* PrepStack — SQL Queries interview cheat sheet.
    Sources consulted: PostgreSQL documentation (queries, window functions, WITH queries,
    materialized views, CREATE PROCEDURE), SQLite documentation (SELECT, window functions,
    lang_with, foreign keys), MySQL 8.x reference manual, and common question lists

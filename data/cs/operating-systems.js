@@ -1,4 +1,4 @@
-/* Dev Recall — Operating Systems interview cheat sheet.
+/* PrepStack — Operating Systems interview cheat sheet.
    Sources consulted: Operating System Concepts (Silberschatz et al.), OSTEP (Arpaci-Dusseau),
    docs.kernel.org (CFS and EEVDF scheduler docs, memory management docs), man7.org Linux man pages
    (fork, execve, pipe, signal, futex, mmap), and common question lists (GeeksforGeeks, InterviewBit).

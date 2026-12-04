@@ -1,4 +1,4 @@
-/* Dev Recall — core: shared header/footer, theme, storage, highlighter and the three page renderers
+/* PrepStack — core: shared header/footer, theme, storage, highlighter and the three page renderers
    (home, module hub, topic). Pages are thin shells: <body data-page="…" data-root="…" data-module="…" data-topic="…">. */
 (function () {
   'use strict';
@@ -121,7 +121,7 @@
     const crumbs = opts.crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${opts.crumbs.map((c, i) => (i ? '<span class="sep">›</span>' : '') + (c.href ? `<a href="${c.href}" class="${c.cls || ''}">${esc(c.label)}</a>` : `<span class="here">${esc(c.label)}</span>`)).join('')}</nav>` : '';
     return `<header class="top"><div class="top-in">
       ${opts.menu ? '<button class="icon-btn" id="menu" aria-label="Open sections">☰</button>' : ''}
-      <a class="brand" href="${homeUrl()}" aria-label="Dev Recall home"><span class="logo">DR</span><b>Dev Recall</b></a>
+      <a class="brand" href="${homeUrl()}" aria-label="PrepStack home"><span class="logo">PS</span><b>PrepStack</b></a>
       ${crumbs}<span class="sp"></span>
       <button class="search-btn" data-act="search" aria-label="Search all topics">🔍<span>Search all topics…</span><kbd>${KEY}</kbd></button>
       <button class="icon-btn" id="theme" aria-label="Switch theme">🌙</button>
@@ -153,13 +153,13 @@
       <section class="home-hero">
         <span class="eyebrow"><span aria-hidden="true">⚡</span><span>Interview revision, made simple</span></span>
         <h1>Revise any tech topic <em>in minutes</em>, right before your interview.</h1>
-        <p class="lead">Dev Recall is a free set of crisp, interview-focused cheat sheets. Each one gives you the key concepts, code with its real output, common gotchas and the questions interviewers actually ask, across ${total} topics.</p>
+        <p class="lead">PrepStack is a free set of crisp, interview-focused cheat sheets. Each one gives you the key concepts, code with its real output, common gotchas and the questions interviewers actually ask, across ${total} topics.</p>
         <button class="big-search" data-act="search">🔍<span>Search topics, concepts or interview questions…</span><kbd>${KEY}</kbd></button>
         <div class="pop"><span>Jump to:</span>${MODS.map(m => `<a href="${modUrl(m)}"><span aria-hidden="true">${m.icon}</span><span>${esc(m.name)}</span></a>`).join('')}</div>
         <div class="hero-stats"><div><b>${MODS.length}</b><span>modules</span></div><div><b>${total}</b><span>topics</span></div><div><b>${ready}</b><span>ready to revise</span></div><div><b>0</b><span>sign-ups needed</span></div></div>
       </section>
       ${recent.length ? `<section><div class="sec-h"><h2>Continue where you left off</h2></div><div class="recent">${recent.map(x => { const p = progressOf(x.t.id); return `<a href="${topicUrl(x.m, x.t)}">${monoBadge(x.t, 'sm')}<span>${esc(x.t.name)}<small>${p.n ? `${p.d}/${p.n} sections revised` : esc(x.m.name)}</small></span></a>`; }).join('')}</div></section>` : ''}
-      <section><div class="sec-h"><h2>How Dev Recall works</h2><p>Three steps, about 15 minutes per topic.</p></div>
+      <section><div class="sec-h"><h2>How PrepStack works</h2><p>Three steps, about 15 minutes per topic.</p></div>
         <div class="steps">
           ${step('🧭', 'Pick your topic', 'Choose a module, then the technology you are being interviewed on. Every page uses the same layout, so you always know where to look.')}
           ${step('⚡', 'Skim the 15-minute revision', 'Each page opens with a numbered must-know list. Open any section for key points, comparisons, code and the classic traps.')}

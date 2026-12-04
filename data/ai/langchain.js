@@ -1,4 +1,4 @@
-/* Dev Recall — LangChain & LangGraph interview cheat sheet.
+/* PrepStack — LangChain & LangGraph interview cheat sheet.
    Sources consulted: docs.langchain.com (LangChain v1 release notes and migration guide, agents,
    middleware, models, structured output, tools, retrieval, multi-agent, LangGraph graph API,
    persistence, interrupts, streaming), python.langchain.com API reference, LangSmith docs, and

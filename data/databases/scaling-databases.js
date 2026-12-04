@@ -1,4 +1,4 @@
-/* Dev Recall — Scaling Databases interview cheat sheet.
+/* PrepStack — Scaling Databases interview cheat sheet.
    Sources consulted: PostgreSQL 18 docs (high availability, replication settings, partitioning,
    uuidv7), MySQL 8.4 reference manual (replication, semi-synchronous replication, GTIDs),
    PgBouncer docs and changelog, HikariCP "About Pool Sizing", RFC 9562 (UUIDs), Vitess, Citus,

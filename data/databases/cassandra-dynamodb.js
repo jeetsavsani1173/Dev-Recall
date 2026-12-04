@@ -1,4 +1,4 @@
-/* Dev Recall — Cassandra & DynamoDB interview cheat sheet.
+/* PrepStack — Cassandra & DynamoDB interview cheat sheet.
    Sources consulted: Apache Cassandra 5.0/6.0 documentation (architecture, storage engine, compaction,
    CQL, "New features"), the Amazon DynamoDB Developer Guide (core components, read/write capacity,
    secondary indexes, transactions, TTL, Streams, DAX, global tables), the 2007 Amazon Dynamo paper,

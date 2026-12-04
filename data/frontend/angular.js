@@ -1,4 +1,4 @@
-/* Dev Recall — Angular interview cheat sheet.
+/* PrepStack — Angular interview cheat sheet.
    Sources consulted: angular.dev guides and API reference (signals, resource, zoneless,
    change detection, DI, routing, forms, signal forms, SSR/hydration, testing, version
    compatibility), rxjs.dev, and common question lists (GeeksforGeeks, InterviewBit,

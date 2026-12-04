@@ -1,4 +1,4 @@
-/* Dev Recall — AWS Core Services interview cheat sheet.
+/* PrepStack — AWS Core Services interview cheat sheet.
    Sources consulted: AWS documentation (IAM policy evaluation logic, EC2, VPC, S3, Lambda quotas,
    API Gateway quotas, SQS quotas, Route 53 routing policies, KMS, Well-Architected Framework,
    "Disaster Recovery of Workloads on AWS" whitepaper), roadmap.sh, GeeksforGeeks and InterviewBit

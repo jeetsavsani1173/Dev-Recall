@@ -1,4 +1,4 @@
-/* Dev Recall — Go interview cheat sheet.
+/* PrepStack — Go interview cheat sheet.
    Sources consulted: go.dev (Language Specification, Effective Go, Go 1.22 / 1.25 / 1.26 release notes,
    Go Blog posts on slices, errors, loop variables, routing enhancements and the race detector, Go Memory Model),
    pkg.go.dev docs for sync, context, errors, net/http and testing, and common question lists

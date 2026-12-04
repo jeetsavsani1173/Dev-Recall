@@ -1,4 +1,4 @@
-/* Dev Recall — Computer Networks interview cheat sheet.
+/* PrepStack — Computer Networks interview cheat sheet.
    Sources consulted: IETF RFCs (791, 8200, 1918, 6598, 1071, 2131, 9293, 6298, 5681, 9438, 1034/1035,
    9110–9114, 9000, 8446, 6455), MDN Web Docs (HTTP, TLS, WebSockets), Python ipaddress docs,
    Cloudflare Learning Center, and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh).

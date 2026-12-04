@@ -1,4 +1,4 @@
-/* Dev Recall — OOP & SOLID interview cheat sheet.
+/* PrepStack — OOP & SOLID interview cheat sheet.
    Sources consulted: Java Language Specification (SE 21, ch. 8–9), Oracle Java Tutorials (OOP concepts,
    interfaces, inheritance), Python docs (classes, MRO), Effective Java 3rd ed. ideas (items on builders,
    singletons, composition, equals/hashCode, immutability), the Gang of Four catalogue, refactoring.guru,

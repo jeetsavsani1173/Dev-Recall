@@ -1,4 +1,4 @@
-/* Dev Recall — Transactions & Isolation interview cheat sheet.
+/* PrepStack — Transactions & Isolation interview cheat sheet.
    Sources consulted: PostgreSQL docs (Concurrency Control: transaction isolation, explicit
    locking, SSI, WAL), MySQL 8.x reference manual (InnoDB locking, transaction isolation
    levels, consistent reads, deadlocks), Microsoft SQL Server docs (SET TRANSACTION ISOLATION

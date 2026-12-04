@@ -1,4 +1,4 @@
-/* Dev Recall — LLMOps & Evaluation interview cheat sheet.
+/* PrepStack — LLMOps & Evaluation interview cheat sheet.
    Sources consulted: OWASP Top 10 for LLM Applications 2025 (genai.owasp.org), OpenTelemetry GenAI
    semantic conventions, docs for promptfoo, DeepEval, RAGAS, LangSmith, Braintrust, OpenAI Evals,
    Langfuse, Arize Phoenix, NeMo Guardrails, Guardrails AI, LiteLLM, vLLM, Hugging Face TGI and Ollama,

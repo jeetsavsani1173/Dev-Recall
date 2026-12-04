@@ -1,4 +1,4 @@
-/* Dev Recall — Elasticsearch interview cheat sheet.
+/* PrepStack — Elasticsearch interview cheat sheet.
    Sources consulted: elastic.co reference docs (shard sizing, near real-time search, translog,
    analysis, mapping, Query DSL, aggregations, paginate search results, kNN search, RRF, ILM,
    data tiers, aliases, reindex), Lucene BM25Similarity docs, opensearch.org, and common question

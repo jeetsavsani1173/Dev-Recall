@@ -1,4 +1,4 @@
-/* Dev Recall — React interview cheat sheet.
+/* PrepStack — React interview cheat sheet.
    Sources consulted: react.dev (Learn + API reference + blog posts for React 18, 19, 19.2, 19.3 and
    React Compiler v1.0), legacy.reactjs.org reconciliation notes, testing-library.com, reactrouter.com,
    and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own words.

@@ -1,4 +1,4 @@
-/* Dev Recall — Prompt Engineering interview cheat sheet.
+/* PrepStack — Prompt Engineering interview cheat sheet.
    Sources consulted: OpenAI API docs (prompt engineering, structured outputs, prompt caching),
    Anthropic/Claude docs (prompt engineering guide, XML tags, prompt caching), Google Gemini prompting
    guide, OWASP Top 10 for LLM Applications 2025 (LLM01 prompt injection, LLM07 system prompt leakage),

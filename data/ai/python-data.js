@@ -1,4 +1,4 @@
-/* Dev Recall — Python for Data (NumPy, Pandas) interview cheat sheet.
+/* PrepStack — Python for Data (NumPy, Pandas) interview cheat sheet.
    Sources consulted: numpy.org docs (ndarray, broadcasting, indexing, copies and views, random Generator),
    pandas.pydata.org docs (user guide, "What's new in 3.0.0", Copy-on-Write migration guide),
    docs.pola.rs (Polars user guide), and common question lists (GeeksforGeeks, InterviewBit,

@@ -1,4 +1,4 @@
-/* Dev Recall — MySQL interview cheat sheet.
+/* PrepStack — MySQL interview cheat sheet.
    Sources consulted: MySQL Reference Manual (8.0 / 8.4 / 9.x, InnoDB, replication, optimizer chapters),
    MySQL release notes and endoflife.date for the release model, Percona XtraBackup docs, vitess.io docs,
    lefred.be notes on 8.4 defaults, and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh).

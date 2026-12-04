@@ -1,4 +1,4 @@
-/* Dev Recall — NestJS interview cheat sheet.
+/* PrepStack — NestJS interview cheat sheet.
    Sources consulted: docs.nestjs.com (overview, fundamentals, techniques, security, microservices,
    GraphQL, WebSockets, recipes, FAQ request lifecycle, v12 migration guide), the TypeORM, Prisma and
    Mongoose docs, and common NestJS interview question lists. Written in our own words.

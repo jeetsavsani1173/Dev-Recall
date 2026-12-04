@@ -1,4 +1,4 @@
-/* Dev Recall — FastAPI interview cheat sheet.
+/* PrepStack — FastAPI interview cheat sheet.
    Sources consulted: FastAPI official docs (tutorial, advanced user guide, deployment),
    Starlette docs, Pydantic v2 docs, pydantic-settings docs, SQLAlchemy 2.0 asyncio docs,
    Uvicorn deployment docs, the ASGI spec, and common question lists (GeeksforGeeks,

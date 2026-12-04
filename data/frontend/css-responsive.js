@@ -1,4 +1,4 @@
-/* Dev Recall — CSS & Responsive Design interview cheat sheet.
+/* PrepStack — CSS & Responsive Design interview cheat sheet.
    Sources consulted: MDN Web Docs (cascade, @layer, stacking context, container queries, BFC,
    flexbox, grid, responsive images), web.dev (Learn CSS, rendering performance, responsive images),
    CSS-Tricks (flexbox and grid guides, centering), and common question lists (GeeksforGeeks,

@@ -1,4 +1,4 @@
-/* Dev Recall — Express.js interview cheat sheet.
+/* PrepStack — Express.js interview cheat sheet.
    Sources consulted: expressjs.com (5.x API reference, routing, middleware, error handling,
    "Migrating to Express 5", behind proxies, production security and performance best practices),
    Node.js docs (http, cluster, querystring), docs for helmet, cors, express-rate-limit,

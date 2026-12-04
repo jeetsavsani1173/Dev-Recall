@@ -1,4 +1,4 @@
-/* Dev Recall — Next.js interview cheat sheet.
+/* PrepStack — Next.js interview cheat sheet.
    Sources consulted: nextjs.org docs (App Router getting started, API reference for proxy, use cache,
    caching, edge runtime), the Next.js 15 and Next.js 16 release posts, react.dev (Server Components,
    'use client', 'use server'), and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh).

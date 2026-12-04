@@ -1,4 +1,4 @@
-/* Dev Recall — Observability interview cheat sheet.
+/* PrepStack — Observability interview cheat sheet.
    Sources consulted: prometheus.io docs (data model, metric types, PromQL, histograms, alerting),
    opentelemetry.io docs (concepts, Collector, sampling, semantic conventions), W3C Trace Context spec,
    Google SRE book and SRE workbook (monitoring distributed systems, SLOs, alerting on SLOs, postmortems),

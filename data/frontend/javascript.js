@@ -1,4 +1,4 @@
-/* Dev Recall — JavaScript interview cheat sheet.
+/* PrepStack — JavaScript interview cheat sheet.
    Sources consulted: MDN Web Docs, javascript.info, the ECMAScript spec, and common question lists
    (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own words. Every snippet with `out`
    is executed by tools/check.mjs and must print exactly that output. */

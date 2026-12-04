@@ -1,4 +1,4 @@
-/* Dev Recall — Browser & Web Performance interview cheat sheet.
+/* PrepStack — Browser & Web Performance interview cheat sheet.
    Sources consulted: web.dev (Core Web Vitals, LCP, INP, CLS, rendering on the web, critical
    rendering path), MDN Web Docs (Performance APIs, HTTP caching, service workers, resource hints,
    fonts), Chrome for Developers (browser architecture, DevTools), and common question lists

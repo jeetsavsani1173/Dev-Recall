@@ -1,4 +1,4 @@
-/* Dev Recall — C# & ASP.NET Core interview cheat sheet.
+/* PrepStack — C# & ASP.NET Core interview cheat sheet.
    Sources consulted: Microsoft Learn (C# language reference, "What's new in C# 14/15", .NET runtime
    and GC docs, ASP.NET Core fundamentals for .NET 10, EF Core docs), the .NET support policy page,
    and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own words.

@@ -1,4 +1,4 @@
-/* Dev Recall — Docker interview cheat sheet.
+/* PrepStack — Docker interview cheat sheet.
    Sources consulted: docs.docker.com (Engine, Dockerfile reference, Build/BuildKit, Compose
    specification, networking, storage, security, restart policies, logging), the OCI specs
    (opencontainers.org), containerd and runc docs, podman.io, Linux man pages (namespaces,

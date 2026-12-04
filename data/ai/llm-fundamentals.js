@@ -1,4 +1,4 @@
-/* Dev Recall — LLM Fundamentals interview cheat sheet.
+/* PrepStack — LLM Fundamentals interview cheat sheet.
    Sources consulted: OpenAI API docs (quickstart, Responses API, function calling, structured
    outputs, reasoning), Anthropic Claude docs (Messages API, streaming, prompt caching, tool use,
    batches), Hugging Face docs (tokenizers, generation strategies, KV cache), papers (Attention Is

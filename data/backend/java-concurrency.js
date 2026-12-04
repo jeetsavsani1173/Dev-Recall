@@ -1,4 +1,4 @@
-/* Dev Recall — Java Multithreading interview cheat sheet.
+/* PrepStack — Java Multithreading interview cheat sheet.
    Sources consulted: Oracle Java SE 21 API docs (java.lang.Thread, java.util.concurrent),
    the Java Language Specification ch. 17 (memory model), OpenJDK JEPs 444, 491, 505 and 525,
    Java Concurrency in Practice, and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh).

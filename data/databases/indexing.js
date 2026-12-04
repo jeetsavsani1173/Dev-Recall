@@ -1,4 +1,4 @@
-/* Dev Recall — Indexing & Query Optimization interview cheat sheet.
+/* PrepStack — Indexing & Query Optimization interview cheat sheet.
    Sources consulted: PostgreSQL docs (Indexes chapter, Using EXPLAIN, Planner Statistics, Routine Vacuuming),
    MySQL 8.4 Reference Manual (InnoDB indexes, EXPLAIN output, optimization), SQLite docs (Query Planner,
    EXPLAIN QUERY PLAN, Partial and Expression indexes, FTS5), use-the-index-luke.com, and common question

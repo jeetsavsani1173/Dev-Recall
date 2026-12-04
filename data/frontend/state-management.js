@@ -1,4 +1,4 @@
-/* Dev Recall — State Management interview cheat sheet.
+/* PrepStack — State Management interview cheat sheet.
    Sources consulted: react.dev (Context, useSyncExternalStore, Managing State), redux.js.org
    (Fundamentals, Style Guide, Normalizing State, Reselect, Redux Toolkit and RTK Query docs),
    TanStack Query v5 docs (Important Defaults, Query Invalidation, Optimistic Updates), swr.vercel.app,

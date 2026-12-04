@@ -1,4 +1,4 @@
-/* Dev Recall — Spring Boot interview cheat sheet.
+/* PrepStack — Spring Boot interview cheat sheet.
    Sources consulted: Spring Framework reference (docs.spring.io: core container, AOP, transactions, Web MVC,
    WebFlux), Spring Boot reference and the Spring Boot 3.x / 4.0 release notes and migration guide, Spring
    Security reference (architecture, OAuth2 resource server, 7.0 migration), Baeldung guides, and common

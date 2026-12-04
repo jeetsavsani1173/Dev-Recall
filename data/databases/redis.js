@@ -1,4 +1,4 @@
-/* Dev Recall — Redis & Caching interview cheat sheet.
+/* PrepStack — Redis & Caching interview cheat sheet.
    Sources consulted: redis.io docs (data types, EXPIRE, key eviction, persistence, replication,
    Sentinel, cluster spec, transactions, pipelining, Lua/functions, pub/sub, streams, distributed
    locks, client-side caching), the Redis 8 / AGPLv3 announcement, valkey.io, Martin Kleppmann's

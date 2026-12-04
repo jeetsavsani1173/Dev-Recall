@@ -1,4 +1,4 @@
-/* Dev Recall — Database Design & Normalization interview cheat sheet.
+/* PrepStack — Database Design & Normalization interview cheat sheet.
    Sources consulted: PostgreSQL documentation (constraints, DDL, UUID functions, row security),
    SQLite documentation (foreign keys, STRICT tables, partial indexes), RFC 9562 (UUIDv7),
    Codd/Date normal-form definitions, Kimball dimensional-modelling notes, and common question

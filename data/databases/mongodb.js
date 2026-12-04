@@ -1,4 +1,4 @@
-/* Dev Recall — MongoDB interview cheat sheet.
+/* PrepStack — MongoDB interview cheat sheet.
    Sources consulted: MongoDB Manual (CRUD, indexes, aggregation, data modeling, schema validation,
    transactions, replication, sharding, change streams, read/write concern), MongoDB 8.0 / 9.0 release
    notes and versioning docs, Atlas Search and Vector Search docs, MongoDB University data-modeling

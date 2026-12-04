@@ -1,4 +1,4 @@
-/* Dev Recall — Django & DRF interview cheat sheet.
+/* PrepStack — Django & DRF interview cheat sheet.
    Sources consulted: docs.djangoproject.com (topics, ref, 5.2 and 6.0 release notes),
    django-rest-framework.org (API guide), docs.celeryq.dev (Django integration), and common
    question lists (InterviewBit, GeeksforGeeks, roadmap.sh). Written in our own words. Every

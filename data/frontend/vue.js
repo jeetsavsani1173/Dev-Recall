@@ -1,4 +1,4 @@
-/* Dev Recall — Vue.js interview cheat sheet.
+/* PrepStack — Vue.js interview cheat sheet.
    Sources consulted: vuejs.org guide and API reference (Vue 3.5), blog.vuejs.org (3.4 / 3.5 release
    posts), pinia.vuejs.org, router.vuejs.org, nuxt.com docs and Nuxt 4 release post, v3-migration.vuejs.org,
    and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own words. Every

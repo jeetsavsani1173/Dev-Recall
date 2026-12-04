@@ -1,4 +1,4 @@
-/* Dev Recall — Deep Learning interview cheat sheet.
+/* PrepStack — Deep Learning interview cheat sheet.
    Sources consulted: PyTorch 2.x docs (torch.nn, torch.optim, torch.amp, autograd notes,
    init, lr_scheduler), Goodfellow/Bengio/Courville "Deep Learning", CS231n notes, original
    papers (He et al. ResNet & He init, Glorot & Bengio, Kingma & Ba Adam, Loshchilov & Hutter

@@ -1,4 +1,4 @@
-/* Dev Recall — Fine-tuning LLMs interview cheat sheet.
+/* PrepStack — Fine-tuning LLMs interview cheat sheet.
    Sources consulted: Hugging Face TRL docs (SFT, DPO, GRPO, ORPO trainers, v1.x), PEFT docs (LoRA, DoRA,
    prompt/prefix tuning, IA3), Transformers bitsandbytes guide, vLLM LoRA docs, OpenAI supervised
    fine-tuning guide, the LoRA, QLoRA, DPO, ORPO, KTO and DeepSeekMath (GRPO) papers, DeepSpeed ZeRO and

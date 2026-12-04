@@ -1,4 +1,4 @@
-/* Dev Recall — Spring Data JPA & Hibernate interview cheat sheet.
+/* PrepStack — Spring Data JPA & Hibernate interview cheat sheet.
    Sources consulted: Spring Data JPA reference (docs.spring.io), Spring Framework transaction docs,
    Spring Boot SQL/JPA docs, Hibernate ORM 6.6 / 7.0 user and migration guides, Jakarta Persistence 3.2 spec,
    and common question lists (GeeksforGeeks, InterviewBit, Baeldung, vladmihalcea.com). Written in our own words.

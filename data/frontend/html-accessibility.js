@@ -1,4 +1,4 @@
-/* Dev Recall — HTML & Accessibility interview cheat sheet.
+/* PrepStack — HTML & Accessibility interview cheat sheet.
    Sources consulted: MDN Web Docs (HTML elements, attributes, ARIA, Web APIs), W3C WAI
    (WCAG 2.2, What's New in WCAG 2.2, ARIA Authoring Practices Guide, Using ARIA), web.dev,
    and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own

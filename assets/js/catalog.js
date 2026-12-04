@@ -1,11 +1,11 @@
-/* Dev Recall — catalog: the single source of truth for modules and topics.
+/* PrepStack — catalog: the single source of truth for modules and topics.
    A topic becomes clickable when `ready: true`; its page lives at <module>/<id>.html
    and its content at data/<module>/<id>.js. */
 window.DR_CATALOG = {
   site: {
-    name: 'Dev Recall',
+    name: 'PrepStack',
     tagline: 'Revise any tech topic in minutes before your interview',
-    repo: 'https://github.com/jeetsavsani1173/Dev-Recall',
+    repo: 'https://github.com/jeetsavsani1173/PrepStack',
     author: 'Jeet Savsani'
   },
   modules: [

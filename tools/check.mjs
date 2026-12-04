@@ -1,4 +1,4 @@
-// Dev Recall quality gate. Usage: node tools/check.mjs
+// PrepStack quality gate. Usage: node tools/check.mjs
 // 1. Every ready topic in the catalog has its HTML shell and data file.
 // 2. Data files register correctly; section ids are unique; required fields exist.
 // 3. Every code snippet with `out` is executed and must print exactly `out`.

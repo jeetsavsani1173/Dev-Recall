@@ -1,4 +1,4 @@
-/* Dev Recall — TypeScript interview cheat sheet.
+/* PrepStack — TypeScript interview cheat sheet.
    Sources consulted: the TypeScript Handbook and release notes (typescriptlang.org), the TypeScript
    team blog (TS 5.x, 6.0 and 7.0 announcements), react.dev and the React TypeScript Cheatsheet,
    and common question lists (GeeksforGeeks, InterviewBit, roadmap.sh). Written in our own words.

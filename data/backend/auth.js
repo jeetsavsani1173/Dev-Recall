@@ -1,4 +1,4 @@
-/* Dev Recall — Authentication & Authorization interview cheat sheet.
+/* PrepStack — Authentication & Authorization interview cheat sheet.
    Sources consulted: OWASP Cheat Sheet Series (Password Storage, Session Management, Authentication,
    JWT, Authorization, Credential Stuffing), RFC 6749, RFC 6238/4226, RFC 7519, RFC 7636, RFC 8628,
    RFC 8725, RFC 9700 (OAuth 2.0 Security BCP), the OAuth 2.1 draft, OpenID Connect Core 1.0,

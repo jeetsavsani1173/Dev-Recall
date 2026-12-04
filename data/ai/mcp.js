@@ -1,4 +1,4 @@
-/* Dev Recall — Model Context Protocol interview cheat sheet.
+/* PrepStack — Model Context Protocol interview cheat sheet.
    Sources consulted: the MCP specification at modelcontextprotocol.io (current revision 2026-07-28,
    its changelog, versioning, transports, tools/resources/prompts, MRTR, subscriptions, authorization,
    security best practices and deprecated-features pages; plus the 2025-11-25 legacy revision),

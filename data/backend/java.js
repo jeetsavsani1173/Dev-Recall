@@ -1,4 +1,4 @@
-/* Dev Recall — Core Java interview cheat sheet.
+/* PrepStack — Core Java interview cheat sheet.
    Sources consulted: the Java Language Specification and JVM Specification (docs.oracle.com),
    OpenJDK JEP pages and the JDK 21 / JDK 25 release pages (openjdk.org), the java.util API docs,
    and common question lists (InterviewBit, GeeksforGeeks, roadmap.sh). Written in our own words.

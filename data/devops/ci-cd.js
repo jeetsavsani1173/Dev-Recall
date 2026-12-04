@@ -1,4 +1,4 @@
-/* Dev Recall — CI/CD interview cheat sheet.
+/* PrepStack — CI/CD interview cheat sheet.
    Sources consulted: GitHub Actions docs (docs.github.com: workflow syntax, reusable workflows,
    dependency caching, OIDC, secure use), action repos (actions/checkout, setup-node, cache,
    upload-artifact, attest, aws-actions/configure-aws-credentials), dora.dev, Jenkins Pipeline docs,

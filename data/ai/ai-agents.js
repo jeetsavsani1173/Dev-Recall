@@ -1,4 +1,4 @@
-/* Dev Recall — AI Agents & Tool Calling interview cheat sheet.
+/* PrepStack — AI Agents & Tool Calling interview cheat sheet.
    Sources consulted: Anthropic "Building effective agents" and "Writing tools for agents",
    Anthropic tool-use docs (define tools, tool_use / tool_result), OpenAI function-calling guide
    (Responses and Chat Completions), OpenAI Agents SDK docs, LangGraph docs, Google ADK docs,

@@ -1,8 +1,8 @@
-# Dev Recall
+# PrepStack
 
 Short, interview-focused cheat sheets you can read right before a tech interview. Each one covers the key concepts, code with its real output, common gotchas, and the questions interviewers actually ask.
 
-**Live site:** https://jeetsavsani1173.github.io/Dev-Recall/
+**Live site:** https://jeetsavsani1173.github.io/PrepStack/
 
 ## Features
 
@@ -17,7 +17,7 @@ Short, interview-focused cheat sheets you can read right before a tech interview
 ## Folder structure
 
 ```
-Dev Recall/                 ← repository root, served by GitHub Pages
+PrepStack/                  ← repository root, served by GitHub Pages
 ├── index.html              home page
 ├── 404.html
 ├── .nojekyll               serve files as-is
@@ -54,8 +54,8 @@ python3 -m http.server 8000
 
 ## Deploy to GitHub Pages
 
-1. Push the **contents** of this folder to the root of the `Dev-Recall` repository.
+1. Push the **contents** of this folder to the root of the `PrepStack` repository.
 2. In the repo, go to **Settings → Pages → Build and deployment**: Source "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. The site goes live at `https://<user>.github.io/Dev-Recall/`.
+3. The site goes live at `https://<user>.github.io/PrepStack/`.
 
 All links are relative, so the site works under any sub-path.

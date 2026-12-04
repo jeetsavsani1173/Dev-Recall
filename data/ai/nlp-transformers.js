@@ -1,4 +1,4 @@
-/* Dev Recall — NLP & Transformers interview cheat sheet.
+/* PrepStack — NLP & Transformers interview cheat sheet.
    Sources consulted: Hugging Face Transformers docs (tokenizer summary, pipelines, LLM course),
    "Attention Is All You Need" (Vaswani et al. 2017), BERT, GPT-2, T5, RoFormer (RoPE), GQA,
    FlashAttention and Sentence-BERT papers, Jurafsky & Martin "Speech and Language Processing",

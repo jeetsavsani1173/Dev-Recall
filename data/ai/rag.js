@@ -1,4 +1,4 @@
-/* Dev Recall — RAG & Vector Databases interview cheat sheet.
+/* PrepStack — RAG & Vector Databases interview cheat sheet.
    Sources consulted: Anthropic "Contextual Retrieval" engineering post, pgvector README (v0.8.x),
    FAISS wiki, Qdrant / Weaviate / Milvus / Pinecone / Chroma docs, Sentence-Transformers docs,
    OpenAI embeddings guide, RAGAS docs, Microsoft GraphRAG docs, the HNSW paper (Malkov & Yashunin),

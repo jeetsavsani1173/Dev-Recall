@@ -1,4 +1,4 @@
-/* Dev Recall — global search palette (⌘K / Ctrl K / "/").
+/* PrepStack — global search palette (⌘K / Ctrl K / "/").
    Modules & topics come from the catalog; sections and interview questions are indexed from every
    ready topic's data file, which is lazy-loaded the first time the palette opens. */
 (function () {

@@ -1,4 +1,4 @@
-/* Dev Recall — Node.js interview cheat sheet.
+/* PrepStack — Node.js interview cheat sheet.
    Sources consulted: nodejs.org API docs (modules, esm, events, stream, buffer, fs, http, process,
    child_process, worker_threads, cluster, cli, typescript), the Node.js "Event Loop, Timers and
    process.nextTick()" and "Don't Block the Event Loop" guides, Node.js 22/24/26 release notes,

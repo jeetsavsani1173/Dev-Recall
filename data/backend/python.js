@@ -1,4 +1,4 @@
-/* Dev Recall — Python interview cheat sheet.
+/* PrepStack — Python interview cheat sheet.
    Sources consulted: docs.python.org (Language Reference, Data Model, Library Reference,
    "What's New" for 3.10–3.15, Design FAQ, asyncio and typing docs), the PEPs they link
    (PEP 634, 654, 695, 703, 750, 779, 810), the Python Wiki TimeComplexity page, and common

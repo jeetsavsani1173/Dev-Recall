@@ -1,4 +1,4 @@
-/* Dev Recall — Kubernetes interview cheat sheet.
+/* PrepStack — Kubernetes interview cheat sheet.
    Sources consulted: kubernetes.io docs (concepts, tasks, reference, blog incl. the Nov 2025
    Ingress NGINX retirement post), gateway-api.sigs.k8s.io, the kubernetes/autoscaler VPA docs,
    helm.sh, kustomize docs, EKS/GKE/AKS docs, and common question lists (roadmap.sh,

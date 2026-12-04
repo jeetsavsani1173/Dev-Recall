@@ -1,4 +1,4 @@
-/* Dev Recall — Linux & Shell interview cheat sheet.
+/* PrepStack — Linux & Shell interview cheat sheet.
    Sources consulted: man7.org Linux man pages (proc, signal, fork, execve, bash, systemd, umask),
    freedesktop.org systemd docs, the Filesystem Hierarchy Standard, GNU Bash manual, kernel.org docs,
    and common question lists (InterviewBit, GeeksforGeeks, roadmap.sh DevOps/Linux).

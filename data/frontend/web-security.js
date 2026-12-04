@@ -1,4 +1,4 @@
-/* Dev Recall — Web Security interview cheat sheet.
+/* PrepStack — Web Security interview cheat sheet.
    Sources consulted: MDN Web Docs (Same-origin policy, CORS, CSP, Set-Cookie, Trusted Types,
    Element.setHTML, HSTS, SRI, Clickjacking), OWASP Top 10 2021 and 2025, OWASP Cheat Sheet Series
    (XSS, CSRF, HTML5 Security, Prototype Pollution), RFC 7636 (PKCE), RFC 9700 (OAuth 2.0 Security BCP),

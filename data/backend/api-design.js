@@ -1,4 +1,4 @@
-/* Dev Recall — API Design: REST, GraphQL, gRPC interview cheat sheet.
+/* PrepStack — API Design: REST, GraphQL, gRPC interview cheat sheet.
    Sources consulted: RFC 9110 (HTTP Semantics), RFC 9457 (Problem Details), RFC 5789, RFC 6902,
    RFC 7396, RFC 6455, IETF httpapi drafts (Idempotency-Key, RateLimit headers), Roy Fielding's
    dissertation, Martin Fowler on the Richardson Maturity Model, OpenAPI 3.1/3.2 spec, graphql.org,

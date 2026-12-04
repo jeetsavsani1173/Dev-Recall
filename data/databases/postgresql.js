@@ -1,4 +1,4 @@
-/* Dev Recall — PostgreSQL interview cheat sheet.
+/* PrepStack — PostgreSQL interview cheat sheet.
    Sources consulted: postgresql.org documentation and release notes (17, 18, 19), PgBouncer docs,
    Patroni docs, pgvector README, and common question lists (GeeksforGeeks, InterviewBit,
    roadmap.sh). Written in our own words. Every snippet with `out` is executed by

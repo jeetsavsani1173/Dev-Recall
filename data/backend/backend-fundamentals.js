@@ -1,4 +1,4 @@
-/* Dev Recall — Backend & HTTP Fundamentals interview cheat sheet.
+/* PrepStack — Backend & HTTP Fundamentals interview cheat sheet.
    Sources consulted: MDN Web Docs (HTTP methods, status codes, caching, CORS, cookies, HTTP/2 and HTTP/3),
    RFC 9110 (HTTP Semantics), RFC 9111 (HTTP Caching), RFC 9112/9113/9114 (HTTP/1.1, /2, /3), RFC 6585 (429),
    the IETF Idempotency-Key and RateLimit header drafts, Stripe API docs (idempotent requests), the AWS

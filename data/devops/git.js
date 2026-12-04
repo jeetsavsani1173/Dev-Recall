@@ -1,4 +1,4 @@
-/* Dev Recall — Git interview cheat sheet.
+/* PrepStack — Git interview cheat sheet.
    Sources consulted: git-scm.com reference docs and Pro Git book, git BreakingChanges (Git 3.0 plans),
    GitHub Docs (pull requests, protected branches, LFS, commit signing, push protection),
    conventionalcommits.org, semver.org, trunkbaseddevelopment.com, Atlassian Git tutorials, and common

@@ -91,7 +91,7 @@ fs.writeFileSync(path.join(ROOT, '404.html'), `<!DOCTYPE html>
   <p>The topic may not be published yet, or the link is out of date.</p>
   <a class="btn" id="home" href="/">← Back to ${SITE}</a>
 </div>
-<script>var b=location.pathname.indexOf('/Dev-Recall/')===0?'/Dev-Recall/':'/';document.getElementById('home').href=b;</script>
+<script>var b=location.pathname.indexOf('/PrepStack/')===0?'/PrepStack/':'/';document.getElementById('home').href=b;</script>
 </body>
 </html>
 `);

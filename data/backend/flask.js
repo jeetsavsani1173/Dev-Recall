@@ -1,4 +1,4 @@
-/* Dev Recall — Flask interview cheat sheet.
+/* PrepStack — Flask interview cheat sheet.
    Sources consulted: the official Flask 3.1.x docs (quickstart, application/request context,
    async-await, config, patterns, deploying, security, changelog), Werkzeug and Jinja docs,
    PEP 3333 (WSGI), Python contextvars docs, docs for Flask-SQLAlchemy, Flask-Migrate,

@@ -1,4 +1,4 @@
-/* Dev Recall — ML Fundamentals interview cheat sheet.
+/* PrepStack — ML Fundamentals interview cheat sheet.
    Sources consulted: scikit-learn User Guide (cross-validation, model evaluation, preprocessing,
    ensembles, clustering, decomposition), imbalanced-learn docs, XGBoost docs, SHAP docs,
    Google Machine Learning Crash Course, "An Introduction to Statistical Learning", and common

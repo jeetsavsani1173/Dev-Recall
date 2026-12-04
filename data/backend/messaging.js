@@ -1,4 +1,4 @@
-/* Dev Recall — Kafka & Message Queues interview cheat sheet.
+/* PrepStack — Kafka & Message Queues interview cheat sheet.
    Sources consulted: Apache Kafka 4.x documentation, configuration reference and release
    announcements (4.0–4.4), Confluent developer docs (Schema Registry, transactions), RabbitMQ
    docs (exchanges, confirms, prefetch, quorum queues), AWS SQS developer guide (quotas, FIFO,
